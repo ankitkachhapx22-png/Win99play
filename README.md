@@ -20,3 +20,20 @@ git remote add origin https://github.com/ankitkachhapx22-png/Win99play.git
 
 # 5️⃣ Push to GitHub
 git push -u origin main
+
+cd client
+
+# 1️⃣ Install dependencies
+npm install
+
+# 2️⃣ Install gh-pages package
+npm install --save-dev gh-pages
+
+# 3️⃣ Add deploy script in package.json (copy into scripts)
+# "scripts": { "dev": "vite", "build": "vite build", "preview": "vite preview", "deploy": "gh-pages -d dist" }
+
+# 4️⃣ Build the frontend
+npm run build
+
+# 5️⃣ Deploy to GitHub Pages
+npm run deploy
